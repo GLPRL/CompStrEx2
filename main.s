@@ -1,9 +1,9 @@
-# Gal Pearl
-# Input: any 32-bit integer; 123456789 is an example.
+#<> Gal Pearl
+#ID chosen: mine.
         .data
-id:  .int 123456789
+id:  .int <>
 	.section 	.rodata                                  #Compiled using gcc main.s -no-pie
-format1: .string "%d\n"                        	          #id: 123456789
+format1: .string "%d\n"                        	          #id: <>
 formatt: .string "True\n"
 formatf: .string "False\n"
 	.text
